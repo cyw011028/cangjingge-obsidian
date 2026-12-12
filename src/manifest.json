@@ -1,0 +1,9 @@
+{
+  "id": "memory-dashboard-3d",
+  "name": "藏经阁 · 观复台",
+  "version": "1.3.1",
+  "minAppVersion": "1.4.0",
+  "description": "以水墨字帖、三维太极星图和日历浏览笔记与双向链接。",
+  "author": "",
+  "isDesktopOnly": true
+}
