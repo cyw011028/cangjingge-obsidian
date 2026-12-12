@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>藏经阁 · 观复台 · 水墨示例</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<style>
+html,body,#app{margin:0;height:100%;width:100%;background:#08110f;overflow:hidden}
+<!-- STYLES -->
+#reader{width:min(calc(100% - 36px),540px);max-height:calc(100% - 42px);padding:clamp(22px,4vw,36px);border:1px solid var(--border-strong);border-radius:16px;background:var(--bg-panel);color:var(--text-1);box-shadow:0 20px 64px #010b098c;font-size:15px;overflow:auto;user-select:text}
+#reader::backdrop{background:#03110ed6;backdrop-filter:blur(8px)}
+#reader .crest{display:flex;align-items:center;justify-content:space-between;color:var(--accent-bright);letter-spacing:.14em;font-size:12px}
+#reader h2{font:600 26px/1.5 var(--paper-font);margin:1em 0 .4em}
+#reader .prose{white-space:pre-line;font:400 17px/1.95 var(--paper-font);margin:1.15em 0 1.55em}
+#reader small{font-size:12px;color:var(--text-3)}
+#reader nav{border-top:1px solid var(--border);padding-top:16px;display:flex;gap:8px;flex-wrap:wrap}
+#reader button{color:var(--accent-bright);border-radius:7px;padding:6px 10px;background:var(--accent-soft);font-size:13px;cursor:pointer;white-space:normal}
+#reader button:hover{background:var(--border-strong)}
+</style>
+</head>
+<body>
+<!-- NOTICES -->
+<div id="app"></div>
+<dialog id="reader" aria-labelledby="booktitle">
+  <div class="crest">云间示例库 · 虚构笔记<button id="dismiss">收起</button></div>
+  <h2 id="booktitle"></h2><small></small><div class="prose"></div>
+  <nav aria-label="本帖引用的笔记"></nav>
+</dialog>
+<!-- DATA -->
+<!-- APPLICATION -->
+</body>
+</html>
